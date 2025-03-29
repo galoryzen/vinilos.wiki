@@ -1,48 +1,59 @@
 # Acuerdos
-1. Todos los integrantes del equipo se compromente a mantener una comunicacion constante por el medio de comunicacion escogido, donde deben ser contestados las dudas en plazos de 2h.
-2. Todos los integrantes se comprometen a ser puntuales con las ceremonias acordadas, en caso de no poder asistir, la persona debe comunicar con al menos 1h o 30min de atencion el motivo de su inasistencia, y a ponerse al dia de manera asincronica.
-3. Todos los integrantes deben cumplir con los requisitos de calidad de las entregas, en caso de no poder realizarlo, deben comunicarlo con el grupo con un tiempo de 2 dias de antelacion con respecto al limite de la entrega.
-4. Todos los integrantes se compromente a estar disponibles a colaborar en sesiones de pair programming. 
-5. Todos los integrantes se compromente a realizra la comunicacion unicamente por el medio establecido.
 
-# Metodologias
-El equipo de desarrollo manejara los siguientes encuentros:
-- Reuniones los dias _lunes_ de una duracion de *1 hora* a las *8:00PM* (hora colombiana) con el fin de planear el trabajo de la semana.
-- Reuniones los dias _jueves_ de una duracion de *15 minutos* a las *8:00 PM* (hora colombiana) con el fin de reportar avances de la semana.
-- Reuniones los dias _domingo_ de una duracion de *1 hora* a las *4:00PM* con el fin de organizar la entrega y retrospectiva.
+- Todos los integrantes del equipo se comprometen a mantener una comunicación constante por el medio de comunicación escogido, donde las dudas deben ser contestadas en un plazo de 2 horas.
 
-## Medios de Comunicacion
-Se trabajaran dos maneras de comuniacion:
-- De manera asincronica: Mensajes por el canal de Slack y los comentarios de los PR por la plataforma de GitHub
-- De manera sincronica: Reuniones virtuales por Zoom.
+- Todos los integrantes se comprometen a ser puntuales con las ceremonias acordadas. En caso de no poder asistir, la persona debe comunicarlo con al menos 1 hora o 30 minutos de anticipación y ponerse al día de manera asincrónica.
+
+- Todos los integrantes deben cumplir con los requisitos de calidad de las entregas. En caso de no poder hacerlo, deben comunicarlo al grupo con al menos 2 días de antelación respecto al límite de entrega.
+
+- Todos los integrantes se comprometen a estar disponibles para colaborar en sesiones de pair programming.
+
+- Todos los integrantes se comprometen a realizar la comunicación únicamente por el medio establecido.
+
+# Metodologías
+El equipo de desarrollo manejará los siguientes encuentros:
+
+- Reuniones los días lunes con una duración de 1 hora a las 8:00 PM (hora colombiana) para planear el trabajo de la semana.
+- Reuniones los días jueves con una duración de 15 minutos a las 8:00 PM (hora colombiana) para reportar avances de la semana.
+- Reuniones los días domingo con una duración de 1 hora a las 4:00 PM (hora colombiana) para organizar la entrega y realizar la retrospectiva.
+
+# Medios de Comunicación
+
+Se trabajarán dos maneras de comunicación:
+
+- De manera asincrónica: Mensajes por el canal de Slack y comentarios en los PR por la plataforma de GitHub.
+- De manera sincrónica: Reuniones virtuales por Zoom.
 
 ## Toma de decisiones
-Se usaran los siguientes metodos de toma de decisiones en caso de que se presente alguna decision en la que todo el equipo no este de acuerdo:
-- Argumentacion de las perspectivas
-- Votacion
-- Se escoge la idea con mas cantidad de votos
+Se usarán los siguientes métodos en caso de que el equipo no llegue a un acuerdo:
+
+- Argumentación de las perspectivas.
+- Votación.
+- Se escoge la idea con mayor cantidad de votos.
 
 ## Flujo de trabajo
-Se trabajara con el sistema de ramificacion GitFlow con las siguientes ramas:
-- main: Rama principal
-- relase: Rama que tendra el lanzamiento del sprint
-- development: Rama que tendra todo el trabajo desarrollado durante el sprint.
-- feature: Rama de cada desarrollador donde se manejaran sus funcionalidades nuevas.
+Se trabajará con el sistema de ramificación GitFlow con las siguientes ramas:
 
-Donde el flujo es el siguiente:
-1. El desarrollador crea una rama de *feature/[ID-ISSUE]* con su trabajo.
-2. El desarrollador cuando termina crear su PR apuntado a *development*.
-3. Una vez, su trabajo es revisado, probado y aprobado por al menos un integrante del equipo, mergea a *development*.
-4. Cuando el sprint termine, se mergea la rama de development a *release*.
-5. Se hace el lanzaminto del sprint y se mergea la rama de *release* a *main*.
+- main: Rama principal.
+- release: Rama que contendrá el lanzamiento del sprint.
+- development: Rama que tendrá todo el trabajo desarrollado durante el sprint.
+- feature: Rama de cada desarrollador donde se manejarán sus nuevas funcionalidades.
+
+## Flujo de trabajo:
+1. El desarrollador crea una rama `feature/[ID-ISSUE]` con su trabajo.
+2. Cuando termina, crea su PR apuntando a `development`.
+3. Una vez que su trabajo es revisado, probado y aprobado por al menos un integrante del equipo, se fusiona en `development`.
+4. Al finalizar el sprint, se fusiona la rama `development` en `release`.
+5. Se hace el lanzamiento del sprint y se fusiona la rama `release` en main.
 
 > [!NOTE]
-> Todo los PR deben contar con al menos pruebas unitarias.
+> Todos los PR deben contar con al menos pruebas unitarias.
 
 ## Roles
-El equipo de trabajo decidio un SCRUM Master rotativo por sprint, el resto son desarrolladores.
+El equipo de trabajo decidió que el rol de SCRUM Master será rotativo por sprint; el resto del equipo estará compuesto por desarrolladores.
 
-## Division del trabajo
-Se realizara una sesion de planeacion, donde cada integrante selecciona la tarea la cual el considere que es mas apto y se mantenga un balance entre los integrantes, posterior a eso cada uno crea sus subtareas dentro de la historia y las va desarrollando.
+## División del trabajo
+Se realizará una sesión de planificación donde cada integrante seleccionará la tarea que considere más apta para sus habilidades, manteniendo un balance entre los integrantes. Posteriormente, cada uno creará sus subtareas dentro de la historia y las irá desarrollando.
 
-Se usara un tablero KanBan donde cada uno va actualizando las subtareas.
+Se usará un tablero Kanban donde cada integrante actualizará sus subtareas conforme avancen en su desarrollo.
+
