@@ -1,10 +1,16 @@
 # [Vinilos](Home)
 
-### Información del Proyecto
+# Información del Proyecto
 
 * [Backlog del Producto](Backlog)
 * [Prototipo UX/UI navegable](prototipo)
 
-## Sprints
+# Sprints
 
-###  Inception
+## Inception
+
+## Sprint 1
+
+## Sprint 2
+
+## Sprint 3
