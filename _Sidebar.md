@@ -2,7 +2,7 @@
 
 # Información del Proyecto
 
-* [Backlog del Producto](Backlog-Proyecto)
+* [Backlog del Producto](Backlog-del-Producto)
 * [Prototipo UX/UI navegable](prototipo)
 
 # Sprints
