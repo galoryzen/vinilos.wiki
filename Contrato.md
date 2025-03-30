@@ -1,3 +1,12 @@
+# Equipo de Trabajo
+
+| Nombres        | Apellido  | Correo @uniandes                   | Usuario de GitHub                                              |
+| -------------- | --------- | ---------------------------------- | -------------------------------------------------------------- |
+| Raul           | Lopez     | rj.lopezg1@uniandes.edu.co         | [@galoryzen](https://github.com/galoryzen)                     |
+| Isaac          | Blanco    | i.blancoa@uniandes.edu.co          | [@AlejandroBlanco2001](https://github.com/AlejandroBlanco2001) |
+| Juan Sebastián | Rodriguez | js.rodriguezm12345@uniandes.edu.co | [@JuanSeromo-UniAndes](https://github.com/JuanSeromo-UniAndes) |
+| David          | Escobar   | de.escobarc1@uniandes.edu.co       | [@deescobarc9](https://github.com/deescobarc9)                 |
+
 # Evidencias de la reunión
 
 ![Screenshot from 2025-03-29 17-12-52](https://github.com/user-attachments/assets/615ca3dc-6f86-4a42-a0b4-3962f37fa8ff)
