@@ -4,13 +4,13 @@
 
 * [Backlog del Producto](Backlog-del-Producto)
 * [Prototipo UX/UI navegable](prototipo)
-* [Reuniones](reuniones)
 
 # Sprints
 
 ## Inception
 
 * [Contrato](Contrato)
+* [Reuniones](reuniones_inception)
 
 ## Sprint 1
 
