@@ -7,10 +7,6 @@
 | Juan Sebastián | Rodriguez | js.rodriguezm12345@uniandes.edu.co | [@JuanSeromo-UniAndes](https://github.com/JuanSeromo-UniAndes) |
 | David          | Escobar   | de.escobarc1@uniandes.edu.co       | [@deescobarc9](https://github.com/deescobarc9)                 |
 
-# Evidencias de la reunión
-
-![Screenshot from 2025-03-29 17-12-52](https://github.com/user-attachments/assets/615ca3dc-6f86-4a42-a0b4-3962f37fa8ff)
-
 # Acuerdos
 
 - Todos los integrantes del equipo se comprometen a mantener una comunicación constante por el medio de comunicación escogido, donde las dudas deben ser contestadas en un plazo de 2 horas.
