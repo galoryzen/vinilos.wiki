@@ -11,8 +11,14 @@
 
 * [Contrato](Contrato)
 * [Reuniones](reuniones_inception)
+* [Retrospectiva](Retrospectiva_inception)
 
 ## Sprint 1
+
+* [Reuniones](Reuniones_sprint1)
+* [Diseño de Arquitectura](Diseno_arquitectura_sprint1)
+* [Estrategia de Pruebas](Estrategia_pruebas_sprint1)
+* [APK](APK_sprint1)
 
 ## Sprint 2
 
