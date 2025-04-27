@@ -1,10 +1,8 @@
 # Resultados de estrategias de pruebas
 
-## Pruebas de sistema, E2E, Funcionales, Automatizadas, Continuas
+## E2E
 
 Para realizar estas pruebas se utilizó el api de automatización de espresso, donde se crearon pruebas de interfaz gráfica a la aplicación desarrollada. 
-
-## Pruebas Automatizadas
 
 ### HU01
 
@@ -23,7 +21,7 @@ Para esta [HU03](https://github.com/galoryzen/vinilos/issues/3) se realizó el t
 ![image](https://github.com/user-attachments/assets/4d0b9f3b-69c8-4fa5-94a6-b1f6f84e798c)
 ![image](https://github.com/user-attachments/assets/b2e1dc86-0123-48e2-9f91-d5cf39c8c512)
 
-#### Aceptación, Funcionales, positivas y negativas, Manuales, Final de la iteración
+## Manuales Exploratorias
 
 Para las pruebas manuales se creó el excel [Inventario de pruebas.xls](https://uniandes-my.sharepoint.com/:x:/g/personal/i_blancoa_uniandes_edu_co/EcmKNKqlFb1LtoC4omfAVhABtutKJUI26NyMNwW-_aht-Q) donde se evidencia la ejecución de las pruebas con la respectiva evidencia 
 
