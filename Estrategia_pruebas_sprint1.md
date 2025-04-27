@@ -16,7 +16,6 @@ La aplicación de Vinilos es una nueva App Móvil que le brinda al usuario la ca
 | [01](https://github.com/galoryzen/vinilos/issues/1)  | Consultar catálogo de álbumes               |
 | [02](https://github.com/galoryzen/vinilos/issues/2)  | Consultar información detallada de un álbum |
 | [03](https://github.com/galoryzen/vinilos/issues/3)  | Consultar el listado de artistas            |
-| [16](https://github.com/galoryzen/vinilos/issues/17) | Implementar home page con inicio por roles  |
 
 ### Diagramas
 
