@@ -125,7 +125,8 @@ Desarrollo de Historias de Usuario | 4 | 4 | 4 | 4 |
 Tarea | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4
 -- | -- | -- | -- | --
 Desarrollo de Historias de Usuario | 3 | 3 | 3 | 3
-Elaboración de pruebas Espresso | 3 | 3 | 3 | 3
+Elaboración de pruebas Espresso | 3 | 3 | 3 | 0
+Elaboración de pruebas Manuales | 0 | 0 | 0 | 3
 Análisis y documentación de resultados | 1 | 1 | 1 | 1
 Cierre de sprint y retrospectiva | 1 | 1 | 1 | 1
 
