@@ -107,3 +107,26 @@ Además se detalla la ejecución de la prueba manual de cada HU en los siguiente
 * [Ejecución de pruebas manueles ejecutadas sobre la HU01 (Consultar información detallada de un álbum)](https://github.com/galoryzen/vinilos/issues/24)
 * [Ejecución de pruebas manueles ejecutadas sobre la HU02 (Consultar información detallada de un álbum)](https://github.com/galoryzen/vinilos/issues/23)
 * [Ejecución de pruebas manueles ejecutadas sobre la HU03 (Consultar el listado de artistas)](https://github.com/galoryzen/vinilos/issues/28)
+
+## Distribución de esfuerzo
+
+Para el sprint 2 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
+
+### Semana 1
+Tarea | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4
+-- | -- | -- | -- | --
+Elaboración estrategia de pruebas | 1 | 1 | 1 | 1
+Service Adapter | 1 | 1 | 1 | 1
+Jetpack | 1 | 1 | 1 | 1
+MVVM | 1 | 1 | 1 | 1
+Desarrollo de Historias de Usuario | 4 | 4 | 4 | 4 |
+
+### Semana 2
+Tarea | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4
+-- | -- | -- | -- | --
+Desarrollo de Historias de Usuario | 3 | 3 | 3 | 3
+Elaboración de pruebas Espresso | 3 | 3 | 3 | 3
+Análisis y documentación de resultados | 1 | 1 | 1 | 1
+Cierre de sprint y retrospectiva | 1 | 1 | 1 | 1
+
+
