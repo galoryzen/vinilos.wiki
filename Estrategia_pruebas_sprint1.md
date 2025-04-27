@@ -74,7 +74,7 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas j
 
 ## Distribución de esfuerzo
 
-Para el sprint 2 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
+Para el sprint 1 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
 
 ### Semana 1
 | Tarea                              | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
