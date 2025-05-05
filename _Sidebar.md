@@ -24,4 +24,10 @@
 
 ## Sprint 2
 
+* [Reuniones](Reuniones_sprint2)
+* [Diseño de Arquitectura](Diseno_arquitectura_sprint2)
+* [Estrategia de Pruebas](Estrategia_pruebas_sprint2)
+* [Resultados de la Estrategia](Estrategia_resultados_sprint2)
+* [APK](APK_sprint2)
+
 ## Sprint 3
