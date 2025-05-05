@@ -20,6 +20,7 @@
 * [Estrategia de Pruebas](Estrategia_pruebas_sprint1)
 * [Resultados de la Estrategia](Estrategia_resultados_sprint1)
 * [APK](APK_sprint1)
+* [Retrospectiva](Retrospectiva_sprint1)
 
 ## Sprint 2
 
