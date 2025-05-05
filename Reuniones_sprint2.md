@@ -1,5 +1,7 @@
 # Week 5
 
+![Screenshot from 2025-04-29 22-38-01](https://github.com/user-attachments/assets/059a72a6-08e4-4a2a-80f2-cc4940416677)
+
 ## Puntos tocados
 
 - Retrospectiva Sprint 1
