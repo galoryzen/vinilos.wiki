@@ -16,11 +16,12 @@ Podemos ver como para el primer sprint tuvimos menos trabajo realizado que al qu
 
 ## Tareas para el Sprint 2
 
-| HU                                                     | Nombre                                           |
-| -----------------------------------------------------  | ------------------------------------------------ |
-| [HU04](https://github.com/galoryzen/vinilos/issues/4)  | Consultar la información detallada de un artista |
-| [HU05](https://github.com/galoryzen/vinilos/issues/5)  | Consultar listado de coleccionistas              |
-| [HU16](https://github.com/galoryzen/vinilos/issues/17) | Implementar home page con inicio por roles       |
+| HU                                                     | Nombre                                              |
+| -----------------------------------------------------  | --------------------------------------------------- |
+| [HU04](https://github.com/galoryzen/vinilos/issues/4)  | Consultar la información detallada de un artista    |
+| [HU05](https://github.com/galoryzen/vinilos/issues/5)  | Consultar listado de coleccionistas                 |
+| [HU06](https://github.com/galoryzen/vinilos/issues/6)  | Consultar la información detallada de coleccionista |
+| [HU16](https://github.com/galoryzen/vinilos/issues/17) | Implementar home page con inicio por roles          |
 
 ## [Board de HUs](https://github.com/users/galoryzen/projects/1/views/5)
 
