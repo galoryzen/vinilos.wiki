@@ -32,9 +32,10 @@ Puede acceder a los diagramas en la [siguiente página](https://github.com/galor
 
 El objetivo principal de la estrategia de pruebas, es probar la parte funcional de nuestra aplicación, verificando la correcta implementación y el cumplemiento de los criterios de aceptación. Lo anterior se puede desglosar de la siguiente manera.
 
-1. Probar los flujos principales de la aplicación del listado de funcionalidades (HUs) del Sprint 1.
+1. Probar los flujos principales de la aplicación del listado de funcionalidades (HUs).
 2. Detectar defectos en las funcionalidades para corregir sea en este o el siguiente sprint.
 3. Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
+4. Mantener un alto nivel de desempeño de nuestra aplicación
 
 ### Duración de la estrategia
 
@@ -65,35 +66,37 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas j
 
 ### TNT (Técnicas, Niveles y Tipos) de pruebas
 
-| Nivel      | Tipo                               | Técnica       | Estilo                | Objetivo |
-| ---------- | ---------------------------------- | ------------- | --------------------- | -------- |
-| Sistema    | E2E, Funcionales                   | Automatizadas | Continuas             | 1,2      |
-| Aceptación | Funcionales, positivas y negativas | Manuales      | Final de la iteración | 1,3      |
+| Nivel      | Tipo                               | Técnica                   | Estilo                | Objetivo |
+| ---------- | ---------------------------------- | ------------------------- | --------------------- | -------- |
+| Sistema    | E2E, Funcionales                   | Automatizadas             | Continuas             | 1,2      |
+| Aceptación | Funcionales, positivas y negativas | Manuales                  | Final de la iteración | 1,3      |
+| Sistema    | No funcionales (Perfilamiento)     | Manuales (Android Studio) | Final de la iteración | 4        |
 
 #### Justificación
 
 1. Es necesario combinar el uso de pruebas Manuales y Automatizadas para probar los flujos de la aplicación. Sobretodo al encontrar un error poder corregirlo y dejar la respectiva prueba automatizada que nos asegure que el error no se presente nuevamente en siguientes iteraciones.
 2. Con el fin de mantener la calidad del software a desarrollar, se hace necesario documentar un banco de pruebas que se tomarán en cuenta para mantener el estándar en futuras entregas.
+3. Se realizarán pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente.
 
 ## Distribución de esfuerzo
 
-Para el sprint 1 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
+Para el sprint 2 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
 
 ### Semana 1
 | Tarea                              | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
 | ---------------------------------- | ----------- | ----------- | ----------- | ----------- |
+| Planeación                         | 2           | 2           | 2           | 2           |
 | Elaboración estrategia de pruebas  | 1           | 1           | 1           | 1           |
 | Service Adapter                    | 1           | 1           | 1           | 1           |
 | Jetpack                            | 1           | 1           | 1           | 1           |
 | MVVM                               | 1           | 1           | 1           | 1           |
-| Desarrollo de Historias de Usuario | 4           | 4           | 4           | 4           |
+| Desarrollo de Historias de Usuario | 2           | 2           | 2           | 2           |
 
 ### Semana 2
 | Tarea                                  | Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4 |
 | -------------------------------------- | ----------- | ----------- | ----------- | ----------- |
 | Desarrollo de Historias de Usuario     | 3           | 3           | 3           | 3           |
-| Elaboración de pruebas Espresso        | 3           | 3           | 3           | 0           |
-| Elaboración de pruebas Manuales        | 0           | 0           | 0           | 3           |
+| Elaboración de pruebas Espresso        | 3           | 3           | 3           | 3           |
 | Análisis y documentación de resultados | 1           | 1           | 1           | 1           |
 | Cierre de sprint y retrospectiva       | 1           | 1           | 1           | 1           |
 
