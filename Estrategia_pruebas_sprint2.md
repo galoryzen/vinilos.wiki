@@ -24,7 +24,7 @@ La aplicación de Vinilos es una nueva App Móvil que le brinda al usuario la ca
 
 ### Diagramas
 
-Puede acceder a los diagramas en la [siguiente página](https://github.com/galoryzen/vinilos/wiki/Diseno_arquitectura_sprint1)
+Puede acceder a los diagramas en la [siguiente página](https://github.com/galoryzen/vinilos/wiki/Diseno_arquitectura_sprint2)
 
 ## Contexto
 
