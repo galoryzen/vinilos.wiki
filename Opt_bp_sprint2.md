@@ -55,6 +55,12 @@ Eliminamos los recursos no utilizados y corregimos un recurso que si debía esta
 
 [Link al commit](https://github.com/galoryzen/vinilos/commit/bc71902feccaa355674a498343fafb865b41a19b)
 
+### Mejorar el collector_comment_list_item.xml
+
+[Link al commit](https://github.com/galoryzen/vinilos/commit/a88bee831c61a3bcdbda123e7ca0ff909dfa75dd)
+
+Antes se contaba con un Linear Layout dentro de un constraint Layout, el cual no estaba haciendo nada. Asi quedó el Linear Layout como el root.
+
 # Corrutinas
 
 ## ViewModelScopes
