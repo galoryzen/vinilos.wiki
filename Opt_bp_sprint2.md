@@ -6,7 +6,59 @@ TODO
 
 # Corrutinas
 
+## ViewModelScopes
+
 Previamente ya habíamos implementado corrutinas a los llamados en los ViewModels tal como puede verse aqui:
 
-https://github.com/galoryzen/vinilos/blob/cf90fa9d94025880e6bf3e18c52e377fc4f662da/app/src/main/java/com/example/vinilos/ui/album/AlbumViewModel.kt#L30-L47
+[PermaLink](https://github.com/galoryzen/vinilos/blob/cf90fa9d94025880e6bf3e18c52e377fc4f662da/app/src/main/java/com/example/vinilos/ui/album/AlbumViewModel.kt#L30-L47)
+
+```kotlin
+    private fun fetchAlbums() {
+        viewModelScope.launch {
+            _isLoading.value = true
+            _error.value = null
+            try {
+                val result = repository.getAllAlbums()
+                if (result != null) {
+                    _albums.value = result
+                } else {
+                    _error.value = "Error al cargar los álbumes"
+                }
+            } catch (e: Exception) {
+                _error.value = "Excepción: ${e.message}"
+            } finally {
+                _isLoading.value = false
+            }
+        }
+    }
+```
+
+Donde seguimos lo proporcionado por la documentación de [Android Oficial de Google](https://developer.android.com/topic/libraries/architecture/coroutines)
+
+Más específicamente asociamos la corrutina al scope del ViewModel, haciendo que cuando se destruya el fragmento también lo haga la corrutina.
+
+## Suspend Functions
+
+[PermaLink](https://github.com/galoryzen/vinilos/blob/cf90fa9d94025880e6bf3e18c52e377fc4f662da/app/src/main/java/com/example/vinilos/data/repository/AlbumRepository.kt#L11-L25)
+
+```kotlin
+    suspend fun getAllAlbums(): List<Album>? {
+        try {
+            val response = apiService.getAlbums()
+            if (response.isSuccessful) {
+                Log.d("AlbumRepository", "Data received: ${response.body()}")
+                return response.body()
+            } else {
+                Log.e("AlbumRepository", "API Error Response: ${response.errorBody()?.string()}")
+                return null
+            }
+        } catch (e: Exception) {
+            Log.e("AlbumRepository", "Network Exception: ${e.message}", e)
+            return null
+        }
+    }
+```
+
+También seguimos la documentación de [Android Oficial de Google](https://developer.android.com/kotlin/coroutines/coroutines-adv).
+
 
