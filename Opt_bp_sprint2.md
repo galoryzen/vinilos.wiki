@@ -38,6 +38,10 @@ Siguiendo la documentación [Oficial de Android](https://developer.android.com/d
 
 Así como lo hacen en su [ejemplo](https://github.com/android/views-widgets-samples/tree/main/RecyclerViewKotlin/)
 
+> [!IMPORTANT] 
+> Esto también nos llevó a implementar otras optimizaciones como usar **ListAdapter** y **DiffUtil**.
+
+
 # Corrutinas
 
 ## ViewModelScopes
