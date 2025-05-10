@@ -2,7 +2,40 @@ En búsqueda de satisfacer nuestro objetivo de la estrategia de pruebas, aplicam
 
 # Micro-optimizaciones
 
-TODO
+## Ya implementadas
+
+### RecyclerView
+
+Siguiendo la documentación [Oficial de Android](https://developer.android.com/develop/ui/views/layout/recyclerview) implementamos recycler views al momento de hacer las HUs de Listar.
+
+```kotlin
+    inner class AlbumViewHolder(
+        private val binding: AlbumListItemBinding,
+        private val onItemClicked: (Album) -> Unit
+    ) : RecyclerView.ViewHolder(binding.root) {
+        fun bind(album: Album) {
+            binding.albumNameText.text = album.name
+
+
+            val artistName = album.performers?.firstOrNull()?.name ?: itemView.context.getString(R.string.unknown_artist)
+            binding.albumArtistText.text = artistName
+
+
+            itemView.setOnClickListener {
+                onItemClicked(album)
+            }
+
+
+            Glide.with(binding.root.context)
+                .load(album.cover)
+                .placeholder(R.drawable.baseline_album_24)
+                .error(R.drawable.ic_launcher_foreground)
+                .into(binding.albumCoverImage)
+        }
+    }
+```
+
+Así como lo hacen en su [ejemplo](https://github.com/android/views-widgets-samples/tree/main/RecyclerViewKotlin/)
 
 # Corrutinas
 
