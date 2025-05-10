@@ -41,6 +41,11 @@ Así como lo hacen en su [ejemplo](https://github.com/android/views-widgets-samp
 > [!IMPORTANT] 
 > Esto también nos llevó a implementar otras optimizaciones como usar **ListAdapter** y **DiffUtil**.
 
+## Implementadas para el Sprint 2
+
+### baseAligned = False
+
+[Link al commit](https://github.com/galoryzen/vinilos/commit/10742df3ec5fa4e8bc5ee1c4b5786e55baddaa5e)
 
 # Corrutinas
 
