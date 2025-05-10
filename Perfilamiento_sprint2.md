@@ -14,12 +14,12 @@
 ## Mediciones por Telemetría
 
 ![Screenshot from 2025-05-10 16-29-36](https://github.com/user-attachments/assets/e276e661-cfa7-4fc8-b701-c2d3bbda79db)
-*Figura 1: Dipspositivo #1*
+*Figura 1: Dispositivo #1*
 
 ![Screenshot from 2025-05-10 16-36-02](https://github.com/user-attachments/assets/f594a484-f4b6-4311-9c72-b480683845ad)
-*Figura 2: Dipspositivo #2*
+*Figura 2: Dispositivo #2*
 
 ![Screenshot from 2025-05-10 16-42-37](https://github.com/user-attachments/assets/4cc8da8e-97b5-4055-b7fe-a57ad1642d19)
-*Figura 3: Dipspositivo #3*
+*Figura 3: Dispositivo #3*
 
 ## Medición de memoria
