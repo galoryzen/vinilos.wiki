@@ -29,7 +29,10 @@
 * [Diseño de Arquitectura](Diseno_arquitectura_sprint2)
 * [Estrategia de Pruebas](Estrategia_pruebas_sprint2)
 * [Resultados de la Estrategia](Estrategia_resultados_sprint2)
+* [Micro Optimizaciones + Buenas prácticas](Opt_bp_sprint2)
+* [Perfilamiento](Perfilamiento_sprint2)
 * [APK](APK_sprint2)
 * [Velocidad + Reflexión](sprint2)
+* [Retrospectiva](Retrospectiva_sprint2)
 
 ## Sprint 3
