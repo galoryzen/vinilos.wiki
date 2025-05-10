@@ -8,6 +8,7 @@ En búsqueda de satisfacer nuestro objetivo de la estrategia de pruebas, aplicam
 
 Siguiendo la documentación [Oficial de Android](https://developer.android.com/develop/ui/views/layout/recyclerview) implementamos recycler views al momento de hacer las HUs de Listar.
 
+[PermaLink](https://github.com/galoryzen/vinilos/blob/cf90fa9d94025880e6bf3e18c52e377fc4f662da/app/src/main/java/com/example/vinilos/ui/album/AlbumAdapter.kt#L24-L45)
 ```kotlin
     inner class AlbumViewHolder(
         private val binding: AlbumListItemBinding,
