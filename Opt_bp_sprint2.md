@@ -2,7 +2,7 @@ En búsqueda de satisfacer nuestro objetivo de la estrategia de pruebas, aplicam
 
 # Micro-optimizaciones
 
-## Ya implementadas
+## Ya implementadas previamente
 
 ### RecyclerView
 
@@ -43,9 +43,17 @@ Así como lo hacen en su [ejemplo](https://github.com/android/views-widgets-samp
 
 ## Implementadas para el Sprint 2
 
-### baseAligned = False
+### android:baselineAligned="false"
 
 [Link al commit](https://github.com/galoryzen/vinilos/commit/10742df3ec5fa4e8bc5ee1c4b5786e55baddaa5e)
+
+### Android Lint: Performance > Unused Resources
+
+Eliminamos los recursos no utilizados y corregimos un recurso que si debía estar en uso.
+
+![image](https://github.com/user-attachments/assets/d5f3257f-91cc-4a0d-be4c-a379447a6a41)
+
+[Link al commit](https://github.com/galoryzen/vinilos/commit/bc71902feccaa355674a498343fafb865b41a19b)
 
 # Corrutinas
 
