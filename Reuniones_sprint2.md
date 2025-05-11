@@ -13,3 +13,7 @@
 # Week 6
 
 ## Puntos tocados
+
+- Socialización de dudas para finalizar el sprint
+- Sesión de tutoriales acerca de como modificar la navegación de la app y como afectará la HU16
+- Debate acerca de las micro-optimizaciones y corrutinas, para mirar que habíamos implementado ya y que podía hacerse
