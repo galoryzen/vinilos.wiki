@@ -70,3 +70,8 @@ Si comparamos la primera medición con la segunda en los diferentes dispositivos
 3. Dispositivo 3: 102MB -> 112MB
 
 Es decir con un flujo pequeño y sin tener todas las funcionalidades hasta después a tener todas las funcionalidades y probarlas exhaustivamente no se presentan muchas diferencias.
+
+
+### En resumen
+
+Creemos que contamos con una aplicación optimizada y que cumple con los estándares de calidad que se nos piden. Es una app que no cuenta con problemas de desempeño y se ajusta a los parámetros comunes de estas aplicaciones.
