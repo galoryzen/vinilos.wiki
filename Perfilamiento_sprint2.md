@@ -60,4 +60,13 @@
 
 # Conclusiones
 
-Podemos ver como 
+En cuanto a las mediciones que realizamos podemos ver como los recursos de los sistemas se comportan de la manera que se espera. Se observa el uso de threads aparte para mucha lógica de la aplicación. El uso de memoria no es desorbitado y no hay indicios de que ocurran memory leaks.
+
+El uso de cpu tampoco es muy elevado y no se presentan ANR.
+
+Si comparamos la primera medición con la segunda en los diferentes dispositivos:
+1. Dispositivo 1: 170MB -> 203MB
+2. Dispositivo 2: 231MB -> 319MB
+3. Dispositivo 3: 102MB -> 112MB
+
+Es decir con un flujo pequeño y sin tener todas las funcionalidades hasta después a tener todas las funcionalidades y probarlas exhaustivamente no se presentan muchas diferencias.
