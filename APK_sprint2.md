@@ -2,7 +2,7 @@
 
 ## Descarga
 
-[Link de descarga de la APK](https://drive.google.com/file/d/1mixKth7my-rNRyhy-EbPjnhR4kUzsqbn/view?usp=sharing)
+[Link de descarga de la APK](https://drive.google.com/file/d/1VDqG1Igu1s07zuoWwXjZFD4i504gzLrc/view?usp=sharing)
 
 ## Tutorial
 
