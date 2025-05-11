@@ -52,6 +52,9 @@
 ![image](https://github.com/user-attachments/assets/7b3f531c-053e-4b08-90d8-7aa928ac2a3d)
 *Figura 7: Dispositivo #1 Medición exhaustiva*
 
+![image](https://github.com/user-attachments/assets/838bafdb-15b1-4e43-b165-55a9528bceb5)
+*Figura 8: Dispositivo #2 Medición exhaustiva*
+
 ![image](https://github.com/user-attachments/assets/bbfe6099-4340-481b-9d18-702b0e0127a3)
 *Figura 9: Dispositivo #3 Medición exhaustiva*
 
