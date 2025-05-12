@@ -12,6 +12,8 @@
 
 # Week 6
 
+![Screenshot from 2025-05-06 20-30-12](https://github.com/user-attachments/assets/a3e0ad63-ef4b-4fc7-9721-94758648de7a)
+
 ## Puntos tocados
 
 - Socialización de dudas para finalizar el sprint
