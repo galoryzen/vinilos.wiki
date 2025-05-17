@@ -20,3 +20,10 @@ En el sprint anterior no cumplimos con las expectativas de lo planeado, por lo q
 | -----------------------------------------------------  | --------------------------- | ---------- |
 | [HU07](https://github.com/galoryzen/vinilos/issues/7)  | Crear un álbum              | 8          |
 | [HU08](https://github.com/galoryzen/vinilos/issues/8)  | Asociar tracks con un álbum | 8          |
+
+## [Board de HUs](https://github.com/users/galoryzen/projects/1/views/6)
+
+## Reflexiones
+
+- Debemos mantener el trabajo realizado del anterior sprint para poder cumplir con el MVP
+- Debemos mejorar en hacer trabajo constante y no dejar las cosas para el final
