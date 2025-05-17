@@ -36,3 +36,14 @@
 * [Retrospectiva](Retrospectiva_sprint2)
 
 ## Sprint 3
+
+* [Planeación](sprint3)
+* [Reuniones](Reuniones_sprint3)
+* [Diseño de Arquitectura](Diseno_arquitectura_sprint3)
+* [Estrategia de Pruebas](Estrategia_pruebas_sprint3)
+* [Resultados de la Estrategia](Estrategia_resultados_sprint3)
+* [Micro Optimizaciones + Buenas prácticas](Opt_bp_sprint3)
+* [Perfilamiento](Perfilamiento_sprint2)
+* [APK](APK_sprint3)
+* [Velocidad + Reflexión](sprint3)
+* [Retrospectiva](Retrospectiva_sprint3)
