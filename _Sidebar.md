@@ -44,6 +44,7 @@
 * [Resultados de la Estrategia](Estrategia_resultados_sprint3)
 * [Micro Optimizaciones + Buenas prácticas](Opt_bp_sprint3)
 * [Perfilamiento](Perfilamiento_sprint2)
+* [Accesibilidad](accesibilidad)
 * [APK](APK_sprint3)
 * [Velocidad + Reflexión](sprint3)
 * [Retrospectiva](Retrospectiva_sprint3)
