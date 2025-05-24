@@ -118,3 +118,5 @@ También seguimos la documentación de [Android Oficial de Google](https://devel
 # Cache
 
 Se implementó LRU Cache en la aplicación [Evidencia](https://github.com/galoryzen/vinilos/pull/45)
+
+El cache presenta rendimientos muy notables, sobre todo porque los mismos recursos son presentados en diferentes vistas, lo que permite que la aplicación no tenga que hacer llamados a la API para obtener los mismos datos, lo que reduce el uso de datos y el tiempo de respuesta.
