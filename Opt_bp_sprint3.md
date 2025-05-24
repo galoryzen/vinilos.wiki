@@ -115,4 +115,6 @@ Más específicamente asociamos la corrutina al scope del ViewModel, haciendo qu
 También seguimos la documentación de [Android Oficial de Google](https://developer.android.com/kotlin/coroutines/coroutines-adv).
 
 
-# TODO: Implementar caché
+# Cache
+
+Se implementó LRU Cache en la aplicación [Evidencia](https://github.com/galoryzen/vinilos/pull/45)
