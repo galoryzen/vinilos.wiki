@@ -88,7 +88,7 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas j
 4. Se realizarán pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente.
 
 > [!NOTE]
-> El *análisis de desempeño* surge a partir de las pruebas orientadas al desempeño de la aplicación. Encontradas en la [página de perfilamiento](https://github.com/galoryzen/vinilos/wiki/Perfilamiento_sprint3)
+> El **análisis de desempeño** surge a partir de las pruebas orientadas al desempeño de la aplicación. Encontradas en la [página de perfilamiento](https://github.com/galoryzen/vinilos/wiki/Perfilamiento_sprint3)
 
 ## Distribución de esfuerzo
 
