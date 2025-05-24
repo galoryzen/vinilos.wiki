@@ -87,6 +87,9 @@ Para la realización de las pruebas se cuenta con cuatro ingenieros de pruebas j
 3. Si se detectan errores en la aplicación previo a la entrega, se reportarán los incidentes para que los desarrolladores puedan corregirlos.
 4. Se realizarán pruebas de desempeño respecto a la interfaz gráfica, la gestión del procesamiento, memoria, energía, y calidad de código, con el fin de optimizar la aplicación continuamente.
 
+> [!NOTE]
+> El *análisis de desempeño* surge a partir de las pruebas orientadas al desempeño de la aplicación. Encontradas en la [página de perfilamiento](https://github.com/galoryzen/vinilos/wiki/Perfilamiento_sprint3)
+
 ## Distribución de esfuerzo
 
 Para el sprint 3 se propone un esfuerzo por cada ingeniero de 8 horas por semana. A continuación se muestra la distribución de estas horas por semana teniéndo en cuenta el desarrollo de cada Historia de usuario, actividades relacionadas a pruebas de la aplicación y actividades relacionadas con el proceso de scrum.
