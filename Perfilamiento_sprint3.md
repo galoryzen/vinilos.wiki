@@ -58,6 +58,23 @@ Realizaremos primero un perfilamiento con el mismo flujo que el realizado en el 
 
 ## Flujo bajo prueba
 
+1. Ingresar como coleccionista
+2. Ver detalle del primer coleccionista
+3. Volver atrás
+4. Ir a albums
+5. Ver detalle del cuarto álbum
+6. Crear un track de ese álbum
+7. Volver a lista de albums
+8. Ir a artistas
+9. Ver detalle del primer artista
+10. Volver a lista de artistas
+11. Volver a álbums
+12. Ver detalle del cuarto álbum
+13. Volver
+14. Ir a lista de coleccionistas
+15. Ver detalle segundo coleccionista
+16. Volver
+
 ### Telemetría
 
 *Figura 7: Dispositivo #1 MVP*
