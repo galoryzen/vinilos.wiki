@@ -45,6 +45,12 @@ Realizaremos primero un perfilamiento con el mismo flujo que el realizado en el 
 *Figura 3: Dispositivo #3*
 ![Screenshot from 2025-05-24 21-52-40](https://github.com/user-attachments/assets/d3064cbb-168e-47aa-8666-c0ab3de62662)
 
+### Análisis
+
+En cuanto al consumo de memoria vemos un uso mayor en este sprint, debido a más funcionalidades pero también porque habían mas datos en la aplicación que cuando se probó en el sprint 2. Habiendo tenido ya más de 20 albums creados.
+
+El consumo de CPU es muy similar, entre los mismos rangos de %CPU y threads.
+
 ### Consumo de red
 
 *Figura 4: Dispositivo #1 Red*
@@ -55,6 +61,10 @@ Realizaremos primero un perfilamiento con el mismo flujo que el realizado en el 
 
 *Figura 6: Dispositivo #3 Red*
 ![Screenshot from 2025-05-24 21-52-56](https://github.com/user-attachments/assets/e22f9015-7747-4512-9256-d51c37ba5339)
+
+### Análisis
+
+En la parte de red vemos un pico que se debe al listado de albums. Al hacer varias pruebas contabamos con una lista de al rededor de 20 albums y debido a ello se debe el pico. Pero del resto vemos que la aplicación es bastante estable en su consumo de red.
 
 ## Medición Completa del MVP
 
