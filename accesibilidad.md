@@ -30,8 +30,19 @@ https://github.com/galoryzen/vinilos/pull/51/commits/a434ee9db917e05c899ea182ba1
 
 Para esta herramienta, revisamos todas las vistas dentro de la carpeta de *layout* y fuimos verificando y corrigiendo los problemas encontrados en cada elemento de la interfaz gráfica. A continuación, se presentan algunas imágenes de ejemplo:
 
+![image](https://github.com/user-attachments/assets/7b21021f-7616-4be5-a241-7604ab5a7cd1)
+![image](https://github.com/user-attachments/assets/1c008ce1-f466-4645-b4ba-6fa956a0a92b)
+![image](https://github.com/user-attachments/assets/b91fb10e-b348-4cab-9ae5-244c0439d30e)
+
+
 Entre los errores más comunes detectados se encontraron:
 
 - Problemas de contraste (en imágenes, campos de texto y botones).
 - Falta de etiquetas descriptivas para los lectores de pantalla.
 - Problemas con las dimensiones de ciertos textos.
+
+Puedes ver el commit con la resolución en el siguiente enlace:  
+https://github.com/galoryzen/vinilos/pull/51/commits/6891375e4bde1e1ceaee6f4b8ed4835d5d5decf2
+
+>[!NOTE]
+> Para ciertas imágenes se optó por ignorar el error, ya que podría tratarse de un falso positivo, debido a que las imágenes eran de referencia; por lo tanto, al momento de la ejecución, este error ya no ocurriría.
