@@ -98,6 +98,10 @@ En la parte de red vemos un pico que se debe al listado de albums. Al hacer vari
 *Figura 9: Dispositivo #3 MVP*
 ![Screenshot from 2025-05-24 21-55-55](https://github.com/user-attachments/assets/cbbd8ccc-b7b3-4403-8c83-7ea02fff2ae5)
 
+### Análisis
+
+Se siguie viendo un buen performance de nuestra app aún en el MVP
+
 ### Consumo de Red
 
 *Figura 10: Dispositivo #1 MVP Red*
@@ -109,6 +113,12 @@ En la parte de red vemos un pico que se debe al listado de albums. Al hacer vari
 *Figura 12: Dispositivo #3 MVP Red*
 ![Screenshot from 2025-05-24 21-56-59](https://github.com/user-attachments/assets/09b6247f-0d59-41a1-967f-89ad29410db8)
 
+### Análisis
+
+Mismo pico que se presentaba en el escenario anterior pero del resto un consume estable y nada fuera de lo común. Podría llegar a reducirse si en vez de usar pngs como placeholders se usaran vectores.
+
 # Conclusiones
 
+La inclusión de las funcionalidades de CREATE no impacta significativamente la aplicación. No obstante es cierto que el uso de caché ayudó a la aplicación en cuanto al performance, de no cargar todo el tiempo las listas completas. Especialmente cuando probamos con listas de +20 objetos.
 
+La aplicación demuestra un rendimiento sólido y eficiente en las áreas cruciales de red, memoria y CPU. La estabilidad en el consumo de memoria y el uso moderado de CPU indican una buena optimización general.
