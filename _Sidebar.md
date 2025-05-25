@@ -45,6 +45,7 @@
 * [Micro Optimizaciones + Buenas prácticas](Opt_bp_sprint3)
 * [Perfilamiento](Perfilamiento_sprint3)
 * [Accesibilidad](accesibilidad)
+* [Pruebas de Reconocimiento](pruebas_reconocimiento)
 * [APK](APK_sprint3)
 * [Velocidad + Reflexión](sprint3)
 * [Retrospectiva](Retrospectiva_sprint3)
