@@ -25,6 +25,6 @@ Tests ejecutados e Issues encontrados
 
 # Análisis y conclusiones
 
-- Los monkeys fueron muy útiles para encontrar el mismo tipo de bugs de flujos en nuestra app los cuales corregimos #TODO: PONER COMMIT en el [commit c349d2fc4110b8d45af9f30c8f06278a466f2219](https://github.com/galoryzen/vinilos/commit/c349d2fc4110b8d45af9f30c8f06278a466f2219).
+- Los monkeys fueron muy útiles para encontrar el mismo tipo de bugs de flujos en nuestra app los cuales corregimos en el [commit c349d2fc4110b8d45af9f30c8f06278a466f2219](https://github.com/galoryzen/vinilos/commit/c349d2fc4110b8d45af9f30c8f06278a466f2219).
 - Si bien son muy útiles para temas de flujo, como vimos en la materia de pruebas previamente, no son muy buenos para las Historias de Usuario que implementamos este sprint (Validar creación de datos). Pues siempre ponían los datos mal asi que no lograron crear nada.
 - Mientras se ejecutaba el monkey se encontraron algunos errores extraños que no pertenecían a la app. Por ejemplo un error en el teclado de google mientras se encontraba por fuera de la app buscando en google.
