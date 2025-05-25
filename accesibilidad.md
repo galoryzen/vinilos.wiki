@@ -1,18 +1,37 @@
-Para el apartado de accesibilidad, nos encargamos de usar dos herramientas integradas dentro de nuestro IDE de Android Studio:
+# Accesibilidad en la aplicación
 
-- Analizador de codigo estatico: Android Studio cuenta con una herramienta que nos permite analizar el codigo fuente de nuestra aplicacion en busqueda de errores que no estan relacionados (o no son faciles de detactar) de manera visual, sin embargo, desde una vista de codigo es facil de terminar como lo pueden ser los errores de falta de descripcion en las imagenes o elementos que no son enfocables (focusable) y deberian serlo para ser usados desde el teclado.
+Para el apartado de accesibilidad, utilizamos dos herramientas integradas dentro de nuestro IDE, Android Studio:
 
+- **[Analizador de código estático](https://developer.android.com/guide/topics/ui/accessibility/testing#lint):**  
+  Android Studio cuenta con una herramienta que permite analizar el código fuente de nuestra aplicación en busca de errores que no son fáciles de detectar visualmente. Desde la vista de código, es sencillo identificar problemas como la falta de descripción en imágenes o elementos que deberían ser enfocables (focusable) para poder usarse desde el teclado, pero que no lo son.
 
-# Ejecuccion del analizador estatico del codigo
+- **[Accessibility Scanner](https://developer.android.com/guide/topics/ui/accessibility/testing#accessibility-scanner):**  
+  Es una aplicación integrada directamente en el IDE que resalta errores de accesibilidad asociados a la interfaz gráfica (parte visible), como problemas de contraste, falta de etiquetas descriptivas o errores en las dimensiones de los elementos.
+
+---
+
+## Ejecución del analizador estático de código
+
+Para obtener estos resultados, seguimos los pasos indicados en la documentación para ejecutar la herramienta, y estos fueron los hallazgos:
 
 ![escanereStatico](https://github.com/user-attachments/assets/21935177-108b-46cd-af88-55a6a35d6806)
 
-Donde los 3 errores estaban relacionados:
-- 2 a imagenes sin descripcion para los lectores de pantalla
-- 1 a un boton que deberia ser enfocable para poder ser usado desde un teclado
+Los 3 errores encontrados estuvieron relacionados con:
 
-Commit con la resolucion: https://github.com/galoryzen/vinilos/pull/51/commits/a434ee9db917e05c899ea182ba1678f8fb17d352
+- 2 imágenes sin descripción para los lectores de pantalla.
+- 1 botón que debería ser enfocables para permitir su uso mediante teclado.
 
+Puedes ver el commit con la resolución en el siguiente enlace:  
+https://github.com/galoryzen/vinilos/pull/51/commits/a434ee9db917e05c899ea182ba1678f8fb17d352
 
-# 
+---
 
+## Ejecución del Accessibility Scanner
+
+Para esta herramienta, revisamos todas las vistas dentro de la carpeta de *layout* y fuimos verificando y corrigiendo los problemas encontrados en cada elemento de la interfaz gráfica. A continuación, se presentan algunas imágenes de ejemplo:
+
+Entre los errores más comunes detectados se encontraron:
+
+- Problemas de contraste (en imágenes, campos de texto y botones).
+- Falta de etiquetas descriptivas para los lectores de pantalla.
+- Problemas con las dimensiones de ciertos textos.
