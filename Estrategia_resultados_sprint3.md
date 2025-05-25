@@ -41,3 +41,7 @@ Pero de antemano se reportaron varios issues: [#52](https://github.com/galoryzen
 Se explican a detalle en la sección de la wiki [Perfilamiento](https://github.com/galoryzen/vinilos/wiki/Perfilamiento_sprint3). Donde también se llega a una conclusión acerca de nuestra aplicación la cual fue la siguiente.
 
 La aplicación demuestra un rendimiento sólido y eficiente en las áreas cruciales de red, memoria y CPU. La estabilidad en el consumo de memoria y el uso moderado de CPU indican una buena optimización general.
+
+## Pruebas de accesibilidad
+
+Se encuentran en la sección de [Accesibilidad](https://github.com/galoryzen/vinilos/wiki/accesibilidad)
